@@ -9,7 +9,7 @@
 <div class="say"><span class="em">🐷</span><div>簡單的存錢方法：把每個月的錢分成三份。<b>一半（50%）</b>用在生活必需，<b>三成（30%）</b>買想要的東西，<b>至少兩成（20%）存起來</b>。</div></div>
 <ol class="howto" aria-label="使用步驟"><li><span aria-hidden="true">💰</span>填收入</li><li><span aria-hidden="true">🧾</span>填 4 項大花費</li><li><span aria-hidden="true">👀</span>看能存多少</li></ol>
 <div class="card"><div class="qgrid">
-<div><label for="inc" class="q-lab">💰 每個月實際領到多少錢？</label><input id="inc" min="0" max="10000000" data-why="收入請輸入 0～1,000 萬元之間" type="number" value="50000" inputmode="numeric"><div class="chips" data-for="inc" data-opts="29500:基本工資|35000:3.5 萬|50000:5 萬|70000:7 萬"></div></div>
+<div><label for="inc" class="q-lab">💰 每個月實際領到多少錢？</label><input id="inc" min="0" max="10000000" data-why="收入請輸入 0～1,000 萬元之間" type="number" value="50000" inputmode="numeric"><div class="chips" data-for="inc" data-opts="30900:基本工資|35000:3.5 萬|50000:5 萬|70000:7 萬"></div></div>
 <div><p class="q-lab" style="margin:0">🧾 每個月最大的 4 項花費</p><div class="grid"><div><label for="rent">🏠 房租／房貸</label><input id="rent" min="0" max="1000000" data-why="金額請輸入 0～100 萬元之間" type="number" value="15000" inputmode="numeric"></div><div><label for="food">🍱 吃飯</label><input id="food" min="0" max="1000000" data-why="金額請輸入 0～100 萬元之間" type="number" value="9000" inputmode="numeric"></div><div><label for="trans">🚌 交通</label><input id="trans" min="0" max="1000000" data-why="金額請輸入 0～100 萬元之間" type="number" value="2500" inputmode="numeric"></div><div><label for="fun">🎮 玩樂、購物、旅遊</label><input id="fun" min="0" max="1000000" data-why="金額請輸入 0～100 萬元之間" type="number" value="5000" inputmode="numeric"></div></div></div>
 </div>
 <details class="more" id="more"><summary>➕ 還有其他花費、存款目標？點這裡填（填越多越準）</summary>
@@ -69,7 +69,7 @@ if(I>0){
  if(num('ins')/I>0.1)T.push(['ins','info',`保費占收入 ${pc(num('ins')/I)}，超過 10% 可能保太多了，找時間檢視一下保單 📄`]);
  if(num('ins')===0)T.push(['ins','info','完全沒有保費？建議至少要有醫療險、意外險這類基本保障 🛡️']);
  if(W/I>0.3)T.push(['want','info',`想要類開銷占 ${pc(W/I)}，超過 30%。享受人生沒問題，但也要顧好錢包 🛍️`]);
- if(num('inc')>0&&num('inc')<29500)T.push(['min','info','月薪低於 2026 年最低工資 29,500 元，如果是全職工作，老闆可能違法囉 👀']);
+ if(num('inc')>0&&num('inc')<30900)T.push(['min','info','月薪低於 2027 年最低工資 30,900 元，如果是全職工作，老闆可能違法囉 👀']);
 }
 if(goal>0){
  if(cash>=goal)T.push(['goal','ok',`已經達成 ${fmt(goal)} 元的存錢目標了！🎉 可以設定下一個更大的目標`]);
